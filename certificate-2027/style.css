@@ -30,7 +30,7 @@ a{color:var(--lake)}
 /* cards */
 section.c{background:var(--paper);border-radius:36px;padding:48px;margin:0 0 24px}
 .video{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
-.vbox{aspect-ratio:9/16;max-height:620px;width:100%;max-width:350px;justify-self:center;border-radius:28px;background:var(--mist);object-fit:cover;display:block;padding:0}
+.vbox{aspect-ratio:9/16;height:auto;max-height:620px;width:100%;max-width:350px;justify-self:center;border-radius:28px;background:var(--mist);object-fit:contain;display:block;padding:0}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;list-style:none;padding:0;margin:0}
 .steps li{background:var(--mist);border-radius:24px;padding:24px}
 .steps .n{font-family:Serif,serif;font-style:italic;font-size:44px;line-height:1;color:var(--lake);display:block;margin-bottom:12px}
